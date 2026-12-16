@@ -44,14 +44,9 @@ h1 {
     padding: 14px 16px;
 }
 
-.container {
-    display: flex;
-    gap: 1.5rem;
-}
-
 .intro-tekst {
     flex: 1;
-    padding: 16px;
+    margin: auto 0;
 }
 
 img {
@@ -64,10 +59,11 @@ img {
     background-color: #A9B8C8;
     display: flex;
     max-width: 100%;
+    gap: 1.5rem;
     width: 70%;
     margin: 0 auto;
     border-radius: 15px;
-    box-shadow: 2px 2px 4px #000000;
+    box-shadow: 0 0 10px 0.5px #000
 }
 .footer-links {
     flex: 1;
