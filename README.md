@@ -9,3 +9,8 @@
   - Css code
   - Html code
   - positionering
+# Web bronnen
+- Online
+  - https://www.w3schools.com/
+  - https://stackoverflow.com/questions
+  - https://www.reddit.com/
